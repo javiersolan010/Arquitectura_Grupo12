@@ -1,0 +1,35 @@
+| Nº | Artículo                                                                                                          | Área                                 
+| -- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------ 
+| 1  | Gottlieb et al. *Multiprocessor cache design considerations*                                                      | Caché en multiprocesadores MIMD      
+| 2  | Scheurich & Dubois. *Lockup-free caches in high-performance multiprocessors*                                      | Caché y rendimiento paralelo         
+| 3  | Archibald & Baer. *Cache coherence protocols: evaluation using multiprocessor simulation model*                   | Coherencia de caché                  
+| 4  | Hill & Smith. *Experimental Evaluation of On-Chip Microprocessor Cache Memories*                                  | Memoria caché                        
+| 5  | Goodman. *Using Cache Memory to Reduce Processor-Memory Traffic*                                                  | Jerarquía de memoria                 
+| 6  | Hennessy & Patterson. *Computer Architecture: A Quantitative Approach*                                            | Arquitectura CPU                     
+| 7  | Patterson & Ditzel. *The Case for the Reduced Instruction Set Computer*                                           | Arquitectura RISC                    
+| 8  | Flynn. *Very high-speed computing systems*                                                                        | Clasificación SISD, SIMD, MISD, MIMD 
+| 9  | Dally & Harting. *The End of Moore's Law: A New Beginning for Computer Architecture*                              | Arquitecturas modernas               
+| 10 | Kumar et al. *A New Era of Computer Architecture: Multicore Systems*                                              | Procesadores multicore               
+| 11 | Jouppi. *Improving Direct-Mapped Cache Performance by the Addition of a Small Fully-Associative Cache*            | Diseño de caché                      
+| 12 | Jouppi. *Cache Write Policies and Performance*                                                                    | Políticas de escritura               
+| 13 | Milo et al. *Energy Efficient Cache Architectures*                                                                | Eficiencia energética                
+| 14 | Li et al. *Architectural Support for Cache Coherence*                                                             | Coherencia multinúcleo               
+| 15 | Emer. *The IBM Stretch Computer System*                                                                           | Historia arquitectura computacional  
+| 16 | Shen & Lipasti. *Modern Processor Design*                                                                         | Diseño de CPU                        
+| 17 | Smith. *Cache Memories*                                                                                           | Memorias rápidas                     
+| 18 | Kgil et al. *PicoServer: Using 3D Stacking Technology*                                                            | Arquitecturas eficientes             
+| 19 | Burger et al. *Memory Bandwidth Limitations of Future Microprocessors*                                            | Cuello de botella memoria            
+| 20 | Mutlu. *Memory Systems: A Primer*                                                                                 | Sistemas de memoria                  
+| 21 | Echevarría et al. *Bicameral+ Cache: re-assessing split vector and scalar cache designs for increased efficiency* | Optimización de caché moderna        
+| 22 | Zhang et al. *On Design Space Exploration of Cache System in Multi-Chiplet Systems*                               | Sistemas chiplet y caché             
+| 23 | Bi et al. *Unleashing the potential of MLC STT-RAM caches*                                                        | Nuevas tecnologías de memoria caché  
+| 24 | Eckert et al. *Neural Cache: Bit-Serial In-Cache Acceleration of Deep Neural Networks*                            | Procesamiento dentro de caché        
+| 25 | Yavits et al. *Computer Architecture with Associative Processor Replacing Last Level Cache and SIMD Accelerator*  | Procesamiento paralelo               
+| 26 | Yu et al. *The Exact Rate-Memory Tradeoff for Caching with Uncoded Prefetching*                                   | Optimización de caché                
+| 27 | *Analyzing and Exploiting Memory Hierarchy Parallelism With MLP Stacks*                                           | Paralelismo de memoria               
+| 28 | *Design and performance of a coherent cache for parallel architectures*                                           | Caché coherente                     
+| 29 | *Parallel Supercomputing Today and the Cedar Approach*                                                            | Supercomputación paralela            
+| 30 | *The NYU Ultracomputer - Designing a MIMD Shared Memory Parallel Machine*                                         | Arquitectura MIMD                    
+
+
+
